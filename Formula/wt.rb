@@ -1,8 +1,8 @@
 class Wt < Formula
   desc "A simple git worktree manager"
   homepage "https://github.com/venables/wt"
-  url "https://github.com/venables/wt/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "400091f851a90d14d5db7c80f3dead2b6a3141c64e4f123fe38cfb758d4bf8ce"
+  url "https://github.com/venables/wt/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "7865a2c7897ecedf6c6285c7b28c2f3cd5fdd8920f2b02f72a4479fcc1db623f"
   license "MIT"
 
   depends_on "gum"
@@ -25,6 +25,6 @@ class Wt < Formula
   end
 
   test do
-    assert_match "wt 0.7.1", shell_output("#{bin}/wt --version")
+    assert_match "wt 0.8.0", shell_output("#{bin}/wt --version")
   end
 end
